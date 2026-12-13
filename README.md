@@ -1,12 +1,20 @@
-# ai-toolkit — Version 2
+![AI Developer Studio: prompt workshop and model playground](assets/studio-banner.svg)
 
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![CI](https://github.com/Surwasekiran1/ai-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Surwasekiran1/ai-toolkit/actions/workflows/ci.yml)
+# AI Toolkit · Developer Studio
 
-[![Streamlit demo](https://img.shields.io/badge/Streamlit-Open%20demo-blue)](https://ai-toolkit-ks.streamlit.app/)
+Design a repeatable prompt, preview it as you edit, and export it before making a model call.
 
-**[Open live demo](https://ai-toolkit-ks.streamlit.app/)** · [Developer portfolio](https://surwasekiran1.github.io/developer-portfolio/)
+**[Launch the live demo](https://ai-toolkit-ks.streamlit.app/)** · [Developer portfolio](https://surwasekiran1.github.io/developer-portfolio/) · [Changelog](CHANGELOG.md)
 
-Prompt workshop with JSON variables and token estimates; optional Ollama and Groq playground. Ollama requires a local server; Groq requires your key and sends prompts externally.
+[![Tests](https://github.com/Surwasekiran1/ai-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Surwasekiran1/ai-toolkit/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+| Workspace | What you can do | What you need |
+| --- | --- | --- |
+| **Prompt workshop** | Try a starter template, fill JSON variables, preview text and download a `prompt.txt` file. | No API key, no model call. |
+| **Ollama playground** | Send one prompt to a model running on your own machine. | Ollama and Streamlit on the same computer, plus an installed model. |
+| **Groq playground** | Send a prompt to a hosted model. | Your own Groq API key and an available model ID. Observe quotas and avoid confidential data. |
+
+The public demo cannot reach Ollama on your PC. For a no-key test, open **Prompt workshop** and select **Explain a topic**.
 
 ## Run locally
 
@@ -23,7 +31,7 @@ Run `python -m unittest -v`.
 
 ## Deployment
 
-Use Streamlit Community Cloud, select this repository, main branch and app.py. Free hosting is subject to limits. Do not upload confidential data or commit API keys.
+On Streamlit Community Cloud, select this repository, the `main` branch, and `app.py`. The hosted workshop needs no key; Groq requires a key entered in the app. Free hosting is subject to limits. Do not upload confidential data or commit API keys.
 
 ## Contributing
 
