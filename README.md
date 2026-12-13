@@ -1,23 +1,24 @@
-# ai-toolkit
+# ai-toolkit — Version 2
 
-Offline prompt templates and approximate token estimation. No API keys required.
+Prompt workshop with JSON variables and token estimates; optional Ollama and Groq playground. Ollama requires a local server; Groq requires your key and sends prompts externally.
 
-## Getting started
+## Run locally
 
-Requires Python 3.10+.
+Python 3.10+.
 
 ```sh
-python toolkit.py render examples/prompt.txt examples/values.json
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 
 ## Tests
 
-`python -m unittest -v`
+Run `python -m unittest -v`.
+
+## Deployment
+
+Use Streamlit Community Cloud, select this repository, main branch and app.py. Free hosting is subject to limits. Do not upload confidential data or commit API keys.
 
 ## Contributing
 
-Open an issue describing the problem or submit a pull request with tests. Use synthetic data only.
-
-## Status
-
-Initial implementation; feedback welcome.
+Open issues with synthetic reproducible examples and submit tests with changes.
